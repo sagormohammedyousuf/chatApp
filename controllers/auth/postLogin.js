@@ -41,9 +41,3 @@ const postLogin = async (req, res) => {
 
 module.exports = postLogin;
 
-
-// {
-//     "username": "sagor",
-//     "password": "passwordee",
-//     "mail": "abc@gmail.com"
-// }
